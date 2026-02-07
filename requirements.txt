@@ -1,0 +1,6 @@
+python-telegram-bot==20.7
+requests==2.31.0
+opencv-python-headless==4.9.0.80
+Pillow==10.1.0
+numpy==1.24.3
+easyocr==1.7.1
